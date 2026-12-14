@@ -14,14 +14,6 @@
 
 ---
 
-## Daftar File Tugas Pertemuan 3
-
-* [`akademik_awal.sql`](akademik_awal.sql) — Skrip DDL & DML awal (Kode Program A dan Kode Program B sesuai Modul 3).
-* [`Tugas-3_Akademik_Modifikasi.sql`](Tugas-3_Akademik_Modifikasi.sql) — Skrip modifikasi bermakna (penambahan kolom/constraint pada `mahasiswa`, pembuatan tabel `jadwal_kuliah`, dan query `JOIN`).
-* [`akademik_export.sql`](akademik_export.sql) — Hasil *export* (`mysqldump`) database `akademik` dari MariaDB/XAMPP.
-
----
-
 ## 1. Eksekusi Kode Program Awal (Program A & Program B)
 
 Pada tahap ini dilakukan pembuatan database `akademik` beserta empat tabel utama (`mahasiswa`, `dosen`, `mata_kuliah`, dan `krs`) lengkap dengan penerapan *Primary Key*, *Foreign Key*, serta *Constraints*, dilanjutkan dengan pengujian pengisian data awal.
