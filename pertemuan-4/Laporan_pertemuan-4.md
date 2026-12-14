@@ -14,13 +14,6 @@
 
 ---
 
-## Daftar File Tugas Pertemuan 4
-
-* [`akademik_query_awal.sql`](akademik_query_awal.sql) — Skrip SQL Program A & Program B sesuai Modul 4.
-* [`Tugas-4_Query_Modifikasi.sql`](Tugas-4_Query_Modifikasi.sql) — Skrip SQL hasil 2 modifikasi bermakna (filter multi-kondisi + `CASE WHEN` dan rekap statistik `GROUP BY` + `HAVING` + pola `DELETE` aman).
-
----
-
 ## 1. Eksekusi Kode Program Awal (Program A & Program B)
 
 Pada tahap ini dijalankan perintah DML dasar pada database `akademik` yang sudah dibuat di Pertemuan 3: menambahkan data awal `mahasiswa` (Program A), menyaring data berprestasi menggunakan `WHERE ipk >= 3.50`, mengurutkan dengan `ORDER BY` dan `LIMIT`, memperbarui IPK dengan `UPDATE`, menghitung rekap per program studi menggunakan `GROUP BY`, serta melakukan verifikasi `SELECT` sebelum menjalankan `DELETE` (Program B).
