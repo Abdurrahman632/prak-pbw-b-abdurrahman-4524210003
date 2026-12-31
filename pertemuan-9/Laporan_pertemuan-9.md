@@ -14,7 +14,7 @@
 
 ---
 
-## 1. Studi Kasus & Struktur File
+## Studi Kasus & Struktur File
 
 Mengembangkan studi kasus **Dashboard Sistem Akademik** pada proyek CodeIgniter 4 (`akademik-ci4/`) dengan pendekatan **Mobile-First Design** agar antarmuka menyesuaikan ukuran layar **Smartphone**, **Tablet**, dan **Desktop** tanpa halaman terpisah:
 
@@ -34,33 +34,7 @@ pertemuan-9/
 
 ---
 
-## 2. Konsep Responsif yang Diterapkan
-
-1. **Meta Viewport (`views/dashboard.php`):**  
-   `<meta name="viewport" content="width=device-width, initial-scale=1.0">` memastikan lebar halaman mengikuti lebar layar perangkat.
-2. **Mobile-First Design & CSS Grid (`.dashboard` di `public/css/style.css`):**  
-   - **Smartphone (default `< 600px`):** `grid-template-columns: 1fr` (4 kartu statistik tersusun 1 kolom vertikal).
-   - **Tablet (`@media (min-width: 600px)`):** `grid-template-columns: repeat(2, 1fr)` (2 kolom sejajar).
-   - **Desktop (`@media (min-width: 1000px)`):** `grid-template-columns: repeat(4, 1fr)` (4 kolom sejajar).
-3. **Flexbox untuk Navigasi & Header (`.header`, `.menu`):**  
-   Pada smartphone tombol menu tersusun vertikal (`flex-direction: column`), lalu berubah menjadi horizontal (`flex-direction: row`) mulai lebar `600px`.
-4. **Tabel Responsif (`.table-responsive`):**  
-   Membungkus tabel mahasiswa dengan `overflow-x: auto` agar tabel tetap rapi dan dapat digeser horizontal pada layar sempit tanpa merusak layout halaman.
-
----
-
-## 3. Cara Menjalankan
-
-1. Pastikan layanan **MySQL/MariaDB** di XAMPP berjalan (menggunakan database `akademik_ci4`).
-2. Masuk ke `pertemuan-9/akademik-ci4/` dan jalankan:
-   ```powershell
-   php spark serve
-   ```
-3. Buka `http://localhost:8080/dashboard` dan uji pada ukuran layar Desktop (`1280px`), Tablet (`768px`), dan Smartphone (`390px`).
-
----
-
-## 4. Dokumentasi Visualisasi Responsif
+## Dokumentasi Visualisasi Responsif
 
 ### Tampilan Desktop (`1280 x 800` — 4 Kolom)
 ![Tampilan Desktop Dashboard Akademik](screenshot_desktop.png)
